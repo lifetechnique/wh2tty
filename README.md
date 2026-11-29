@@ -1,5 +1,8 @@
 # wh2tty
 
+example: <img width="1550" height="611" alt="image" src="https://github.com/user-attachments/assets/78c64d6a-a05d-4272-a910-e683c241a991" />
+
+
 An EXPERIMENTAL Rust terminal chat client that uses discord webhooks to send messages and images. Shitcode but it works
 
 Once the bot is set up, people using a preconfigured build dont need a discord account or the discord app.
@@ -45,5 +48,3 @@ Run the exe from target/release. Enter your username(actually just display name)
 ```
 
 images are not encrypted by this version (maybe i'll do it later). received images need a sixel-capable terminal
-
-example: <img width="1550" height="611" alt="image" src="https://github.com/user-attachments/assets/6e412450-c05e-4e50-98ad-d8480bcaabe4" />
