@@ -46,3 +46,4 @@ Run the exe from target/release. Enter your username(actually just display name)
 
 images are not encrypted by this version (maybe i'll do it later). received images need a sixel-capable terminal
 
+example: <img width="1550" height="611" alt="image" src="https://github.com/user-attachments/assets/6e412450-c05e-4e50-98ad-d8480bcaabe4" />
